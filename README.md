@@ -10,10 +10,10 @@
   <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/-Vue3-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
   <img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <br/>
   <!-- 后端技术栈 -->
+   <img src="https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/-Steam-1C2838?style=flat-square&logo=steam&logoColor=white" />
 </div> 
@@ -49,6 +49,6 @@ src="https://camo.githubusercontent.com/7b53063801ebbc1af5a5fb495c7e0b138779d740
     style="width: 80px; height: 80px; vertical-align: middle; margin: 0 20px;"
   />
 </div>
-
+<br/>
 
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sakukae&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
